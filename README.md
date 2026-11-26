@@ -45,13 +45,13 @@ The workbook includes sales summaries and views such as:
 - Sales by roast type
 - Top customers
 
+
 ## Repository Contents
 
 | File | Description |
 |---|---|
 | `Coffee_Sales_Dashboard.xlsx` | The original Excel workbook, including its worksheets and dashboard elements. |
-| `images/dashboard_preview.png` | Static preview image for viewing the project on GitHub. |
-
+| `dashboard_preview.png` | Static preview image of the dashboard. |
 ## Dataset Note
 
 The dataset contains fictional/sample data and is used for learning and portfolio demonstration purposes only. It does not represent real customers or actual commercial transactions.
