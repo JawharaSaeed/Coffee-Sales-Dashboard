@@ -2,7 +2,7 @@
 
 An interactive Microsoft Excel dashboard project exploring coffee sales from 2019 to 2022. The workbook brings together order, customer, and product information to make sales performance easier to explore.
 
-![Coffee sales analysis preview](images/dashboard_preview.png)
+![Coffee Sales Dashboard Preview](dashboard_preview.png)
 
 ## Project Overview
 
